@@ -3,7 +3,7 @@ import datetime
 def create_filename(workout_year, workout_month, workout_day):
    current_dt = datetime.datetime.now()
    workout_filename = 'running_' + workout_day + workout_month + workout_year + '_' + current_dt.strftime('%Y%m%d') \
-      + '_' + current_dt.strftime('%H%M%S')
+      + '_' + current_dt.strftime('%H%M%S') + '.txt'
    return workout_filename
 
 def get_gasoline_price(yearw, monthw, dayw, gasoline_file_input):
